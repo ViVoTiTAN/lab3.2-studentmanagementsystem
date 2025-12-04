@@ -1,0 +1,10 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+
+# datele despre date si loguri
+*.pkl
+*.log
+university_state.dat
+system.log
